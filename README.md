@@ -1,3 +1,5 @@
+[![CI](https://github.com/harsh1854/Notification_Project./actions/workflows/ci.yml/badge.svg)](https://github.com/harsh1854/Notification_Project./actions/workflows/ci.yml)
+
 # Notification System
 
 An asynchronous notification backend built with **Java 17, Spring Boot, Apache Kafka, PostgreSQL and Redis**.
