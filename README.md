@@ -315,6 +315,15 @@ Not set up: a public domain or HTTPS, CI/CD, monitoring, or high availability.
 
 ---
 
+## CI/CD
+
+- GitHub Actions runs on every push: PostgreSQL, Redis and Kafka are started on the runner, then `./mvnw verify` builds and tests the project.
+- On pushes to `master`, after tests pass, a Docker image is built and published to GitHub Container Registry (`ghcr.io/harsh1854/notification-system`).
+- Deployment to EC2 is still manual (SSH and Docker Compose).
+
+---
+
+
 ## Known limitations
 
 - **Delivery is at-least-once, not exactly-once.** If the app crashes after the email provider accepts a message but before `PROCESSED` is stored, a replay can send it again.
